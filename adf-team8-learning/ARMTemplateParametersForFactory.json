@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adf-team8-learning"
+		},
+		"LS_AzureSQL_Team8_password": {
+			"value": ""
+		},
+		"LS_ADLS_Team8_properties_typeProperties_url": {
+			"value": "https://stteam8learn2026.dfs.core.windows.net/"
+		},
+		"LS_AzureSQL_Team8_properties_typeProperties_server": {
+			"value": "sql-team8-learning.database.windows.net"
+		},
+		"LS_AzureSQL_Team8_properties_typeProperties_database": {
+			"value": "sqldb-team8-learning"
+		},
+		"LS_AzureSQL_Team8_properties_typeProperties_userName": {
+			"value": "CloudSA6dab2593"
+		}
+	}
+}
